@@ -1,2 +1,2 @@
 # Radio-Station
-Repo for the radio tower connectivity project. All data and code will be used here
+Repository for the radio tower connectivity project. All data and code that's used will be included here.
